@@ -64,18 +64,23 @@ me.say_hi()
 
 ## 📊 GitHub Statistics
 
+<h2>GitHub Statistics</h2>
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AliHaghbin2006&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliHaghbin2006&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=AliHaghbin2006&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AliHaghbin2006&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA" width="48%" />
 </p>
 
 ---
 
 ## 🔥 Contribution Activity
 
+<h2>Contribution Activity</h2>
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AliHaghbin2006&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=A78BFA&line=A78BFA&point=FFFFFF" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AliHaghbin2006&theme=tokyo-night&bg_color=0D1117&color=A78BFA&line=A78BFA&hide_border=true" width="100%" />
 </p>
+
 ---
 
 ## 🚀 Featured Projects
