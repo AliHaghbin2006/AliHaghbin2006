@@ -65,8 +65,8 @@ me.say_hi()
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AliHaghbin2006&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=38BDF8" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliHaghbin2006&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AliHaghbin2006&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliHaghbin2006&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA" width="48%" />
 </p>
 
 ---
@@ -74,9 +74,8 @@ me.say_hi()
 ## 🔥 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AliHaghbin2006&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=A78BFA&line=38BDF8&point=FFFFFF" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AliHaghbin2006&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=A78BFA&line=A78BFA&point=FFFFFF" width="100%" />
 </p>
-
 ---
 
 ## 🚀 Featured Projects
